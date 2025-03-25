@@ -103,8 +103,6 @@ class Parser:
             message_count = 0
             async for message in messages:
                 message_count += 1
-                if message_count % 1000 == 0:
-                    await asyncio.sleep(1)
                 message_dict = cls.message_to_dict(message)
                 if message_dict is not None:
                     message_dicts.append(message_dict)
