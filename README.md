@@ -71,7 +71,7 @@ Telethon                           1.39.0
 
 
 **1) Клонирование репозитория**  
-```
+```sh
 git clone https://github.com/sergey21000/telegram-message-parser.git
 cd telegram-message-parser
 ```
@@ -111,7 +111,7 @@ cd telegram-message-parser
 **3) Создание файла `.env` (опционально)**  
 Записать полученные `api_id`, `api_hash` и номер телефона в файл `.env`  
 Пример файла `.env`:
-```
+```ini
 API_ID=12345678
 API_HASH=273d1d39g853be059662re23af01f97b
 PHONE_NUMBER=+79001112233
@@ -125,38 +125,38 @@ PHONE_NUMBER=+79001112233
 **1) Создание и активация виртуального окружения (опционально)**
 
 - *Linux*
-  ```
+  ```sh
   python3 -m venv env
   source env/bin/activate
   ```
 
 - *Windows CMD*
-  ```
+  ```sh
   python -m venv env
   env\Scripts\activate
   ```
 
 - *Windows PowerShell*
-  ```
+  ```powershell
   python -m venv env
   env\Scripts\activate.ps1
   ```
 
 **3) Установка зависимостей**  
 
-```
+```sh
 pip install -r requirements.txt
 ```
 
 **4) Запуск приложения**  
 
 - *Linux*
-  ```
+  ```sh
   python3 main.py
   ```
 
 - *Windows*
-  ```
+  ```sh
   python main.py
   ```
 
@@ -170,7 +170,7 @@ pip install -r requirements.txt
 ### 🏃‍ Запуск контейнера из образа Docker HUB
 
 Запуск контейнера из образа Docker HUB
-```
+```sh
 docker run -it -p 7860:7860 \
 	-v ./sessions:/app/sessions \
 	--env-file .env \
@@ -184,12 +184,12 @@ docker run -it -p 7860:7860 \
 ### 🏗 Сборка своего образа и запуск контейнера
 
 Сборка образа
-```
+```sh
 docker build -t telegram-message-parser .
 ```
 
 Запуск контейнера
-```
+```sh
 docker run -it -p 7860:7860 \
   -v ./sessions:/app/sessions \
 	--env-file .env \
