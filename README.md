@@ -191,7 +191,7 @@ docker build -t telegram-message-parser .
 Запуск контейнера
 ```sh
 docker run -it -p 7860:7860 \
-  -v ./sessions:/app/sessions \
+	-v ./sessions:/app/sessions \
 	--env-file .env \
 	--name telegram-message-parser \
 	telegram-message-parser
@@ -232,4 +232,5 @@ docker run -it -p 7860:7860 \
 ## Лицензия
 
 Этот проект лицензирован на условиях лицензии [MIT](./LICENSE).
+
 
